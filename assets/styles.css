@@ -274,7 +274,14 @@ main { min-width: 0; }
   display: grid; grid-template-columns: 1fr 1fr; gap: 28px;
   max-width: 1500px;
 }
+.foot-grid h2,
 .foot-grid h3 { font-family: var(--font-display); font-size: 15px; font-weight: 800; margin: 0 0 10px; color: var(--signal); }
+.foot-grid p { margin: 0 0 10px; color: var(--ink-dim); font-size: 13.5px; }
+.lab-guide { border-top: 1px solid var(--line); background: var(--bg-well); margin-top: 28px; border-radius: var(--radius); border: 1px solid var(--line); }
+.lab-guide a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+.lab-guide a:hover, .lab-guide a:focus-visible { color: var(--signal); }
+.lab-foot-bar { border-top: 1px solid var(--line); background: var(--bg-well); padding: 14px 32px; font-size: 13px; color: var(--ink-dim); }
+@media (max-width: 900px) { .lab-foot-bar { padding: 14px 16px; } }
 .foot-grid ul { margin: 0; padding-left: 18px; color: var(--ink-dim); font-size: 13.5px; }
 .foot-grid li { margin-bottom: 6px; }
 .foot-grid strong { color: var(--ink); }

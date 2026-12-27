@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=39">
+<link rel="stylesheet" href="assets/styles.css?v=40">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f5a623'/%3E%3Cpath d='M12 10l12 6-12 6z' fill='%23101014'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {
@@ -90,6 +90,28 @@
           "url": "https://www.coursera.org/specializations/digital-advertising-strategy"
         }
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://chrisjvargo.com/brandzooka-ctv-lab/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What programmatic metrics can learners inspect in the Brandzooka CTV Screening Room?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Learners can screen 115 real self-serve video creatives across 148 programmatic flights and compare video completion rate, CTR, measured viewability, delivery versus plan, auction win rate, audience targeting chips, spend breakdowns, and 168-hour daypart schedules."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is measured viewability not the same as viewer attention?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Viewability only confirms that enough ad pixels stayed on screen long enough to meet verification thresholds. Combining viewability with completion rate, targeting breadth, and auction win rate shows whether programmatic inventory delivered real watch-through quality or low-selectivity filler."
+          }
+        }
+      ]
     }
   ]
 }
@@ -147,39 +169,46 @@
       <div class="wall" id="schedWall"></div>
     </section>
     <section class="side-section">
-      <h3>Jigsaw slice</h3>
-      <select id="sliceSel" aria-label="Jigsaw slice"><option value="">All slices (1–6)</option><option value="1">Slice 1</option><option value="2">Slice 2</option><option value="3">Slice 3</option><option value="4">Slice 4</option><option value="5">Slice 5</option><option value="6">Slice 6</option></select>
+      <h3>Jigsaw group</h3>
+      <select id="sliceSel" aria-label="Jigsaw group"><option value="">All groups (1–6)</option><option value="1">Group 1</option><option value="2">Group 2</option><option value="3">Group 3</option><option value="4">Group 4</option><option value="5">Group 5</option><option value="6">Group 6</option></select>
     </section>
   </aside>
   <main>
     <div class="goaltabs" id="goalTabs" role="tablist" aria-label="Filter by campaign goal"></div>
     <div class="grid" id="grid" aria-live="polite"></div>
+
+    <section class="lab-guide" aria-label="Methodology and programmatic CTV guide">
+      <div class="foot-grid">
+        <div>
+          <h2>Read the Numbers Honestly</h2>
+          <ul>
+            <li><strong>Completion</strong> = share of impressions watched to the end (0–100).</li>
+            <li><strong>CTR</strong> = clicks ÷ impressions, on a 0–100 scale here.</li>
+            <li><strong>Viewability</strong> = share counted as viewable (0–100). A measured view is not attention — it only means the ad was on screen long enough to count.</li>
+            <li><strong>Delivery</strong> = actual impressions ÷ the platform's projection. Over 100 means it over-delivered.</li>
+            <li><strong>Win rate</strong> = share of auctions this bidder won. Higher usually means less picky bidding.</li>
+          </ul>
+          <h3>Frequently Asked Questions</h3>
+          <p><strong>What programmatic metrics can learners inspect in the Brandzooka CTV Screening Room?</strong> Learners can screen 115 real self-serve video creatives across 148 programmatic flights and compare video completion rate, CTR, measured viewability, delivery versus plan, auction win rate, audience targeting chips, spend breakdowns, and 168-hour daypart schedules.</p>
+          <p><strong>Why is measured viewability not the same as viewer attention?</strong> Viewability only confirms that enough ad pixels stayed on screen long enough to meet verification thresholds. Combining viewability with completion rate, targeting breadth, and auction win rate shows whether programmatic inventory delivered real watch-through quality or low-selectivity filler.</p>
+        </div>
+        <div>
+          <h2>About This Data &amp; Course</h2>
+          <ul>
+            <li>115 self-serve video creatives in 148 flights, Jan–Sep 2017, from the Brandzooka programmatic platform. One tile = one creative; multi-flight tiles show honest aggregates (counts summed, CTR recomputed from totals, completion/viewability/win rate impression-weighted).</li>
+            <li>Some audience values are <strong>hashed codes</strong> (e.g. place IDs). They prove targeting existed but can't be read — the page labels them instead of guessing.</li>
+            <li>Daypart grids show active hours across a 7-day flight week. Weekday mapping is unverified, so days are numbered, not named.</li>
+            <li>Landing-page links are 2017 originals. Many are dead; they still show what the click was selling.</li>
+            <li>Built by <a href="https://chrisjvargo.com/">Dr. Chris J. Vargo</a> (<a href="https://chrisjvargo.com/about/">About</a> · <a href="https://chrisjvargo.com/teaching/">Teaching</a>, University of Colorado Boulder) as the open-access companion lab for <a href="https://www.coursera.org/learn/programmatic-advertising">Programmatic Advertising</a> in the <a href="https://www.coursera.org/specializations/digital-advertising-strategy">Digital Advertising: Strategy, Media Planning &amp; Analytics Specialization</a> on Coursera. Companion resources: <a href="https://chrisjvargo.com/tiktok-ads-studio/">TikTok Ads Studio</a> · <a href="https://github.com/chrisjvargo/digital-advertising-2027-templates">2027 Advertising &amp; GEO Templates</a>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
   </main>
 </div>
 
-<footer class="pagefoot">
-  <div class="foot-grid">
-    <div>
-      <h3>Read the numbers honestly</h3>
-      <ul>
-        <li><strong>Completion</strong> = share of impressions watched to the end (0–100).</li>
-        <li><strong>CTR</strong> = clicks ÷ impressions, on a 0–100 scale here.</li>
-        <li><strong>Viewability</strong> = share counted as viewable (0–100). A measured view is not attention — it only means the ad was on screen long enough to count.</li>
-        <li><strong>Delivery</strong> = actual impressions ÷ the platform's projection. Over 100 means it over-delivered.</li>
-        <li><strong>Win rate</strong> = share of auctions this bidder won. Higher usually means less picky bidding.</li>
-      </ul>
-    </div>
-    <div>
-      <h3>About this data &amp; course</h3>
-      <ul>
-        <li>115 self-serve video creatives in 148 flights, Jan–Sep 2017, from the Brandzooka platform. One tile = one creative; multi-flight tiles show honest aggregates (counts summed, CTR recomputed from totals, completion/viewability/win rate impression-weighted).</li>
-        <li>Some audience values are <strong>hashed codes</strong> (e.g. place IDs). They prove targeting existed but can't be read — the page labels them instead of guessing.</li>
-        <li>Daypart grids show active hours across a 7-day flight week. Weekday mapping is unverified, so days are numbered, not named.</li>
-        <li>Landing-page links are 2017 originals. Many are dead; they still show what the click was selling.</li>
-        <li>Built by <a href="https://chrisjvargo.com/">Dr. Chris J. Vargo</a> (<a href="https://chrisjvargo.com/teaching/">Teaching &amp; Courses</a>, University of Colorado Boulder) as the open-access companion lab for <a href="https://www.coursera.org/learn/programmatic-advertising">Programmatic Advertising</a> in the <a href="https://www.coursera.org/specializations/digital-advertising-strategy">Digital Advertising: Strategy, Media Planning &amp; Analytics Specialization</a> on Coursera. Companion resources: <a href="https://chrisjvargo.com/tiktok-ads-studio/">TikTok Ads Studio</a> · <a href="https://github.com/chrisjvargo/digital-advertising-2027-templates">2027 Media Planning &amp; GEO Templates</a>. Updated December 2026.</li>
-      </ul>
-    </div>
-  </div>
+<footer class="lab-foot-bar pagefoot">
+  Open-access companion lab by <a href="https://chrisjvargo.com/about/">Dr. Chris J. Vargo</a>, University of Colorado Boulder · <a href="https://www.coursera.org/learn/programmatic-advertising">Programmatic Advertising on Coursera</a> · Updated December 2026.
 </footer>
 
 <div class="overlay" id="detailOverlay" hidden>
