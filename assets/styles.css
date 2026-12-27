@@ -42,6 +42,14 @@ body {
   font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em;
   color: var(--signal); margin-bottom: 10px;
 }
+.course-tag a {
+  color: var(--ink); text-decoration: underline; text-underline-offset: 2px;
+}
+.course-tag a:hover, .course-tag a:focus-visible { color: var(--signal); }
+.pagefoot a {
+  color: var(--ink); text-decoration: underline; text-underline-offset: 2px;
+}
+.pagefoot a:hover, .pagefoot a:focus-visible { color: var(--signal); }
 .brand h1 {
   font-family: var(--font-display); font-weight: 900; font-size: 44px;
   line-height: 1.02; letter-spacing: -0.02em; margin: 0 0 8px;

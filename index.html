@@ -9,22 +9,66 @@
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <meta property="article:modified_time" content="2026-12-27T00:00:00Z">
 <link rel="canonical" href="https://chrisjvargo.com/brandzooka-ctv-lab/">
+<link rel="alternate" type="application/atom+xml" title="Chris J. Vargo Publications" href="https://chrisjvargo.com/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Brandzooka CTV Screening Room — Free Interactive CTV Lab | CU Boulder Coursera">
 <meta property="og:description" content="Screen 115 real CTV video creatives with campaign metrics, viewability, completion rate, and targeting. Companion lab for CU Boulder's Programmatic Advertising course on Coursera.">
 <meta property="og:url" content="https://chrisjvargo.com/brandzooka-ctv-lab/">
+<meta property="og:image" content="https://chrisjvargo.com/assets/og-default.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Brandzooka CTV Screening Room — Interactive Programmatic CTV Lab | CU Boulder Coursera">
 <meta name="twitter:description" content="115 real CTV video creatives across 148 Brandzooka flights with completion rate, CTR, viewability, and win rate. Companion lab for CU Boulder's Programmatic Advertising course on Coursera.">
+<meta name="twitter:image" content="https://chrisjvargo.com/assets/og-default.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=38">
+<link rel="stylesheet" href="assets/styles.css?v=39">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f5a623'/%3E%3Cpath d='M12 10l12 6-12 6z' fill='%23101014'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://chrisjvargo.com/#website",
+      "url": "https://chrisjvargo.com/",
+      "name": "Chris J. Vargo — Academic Profile & Digital Advertising Labs",
+      "publisher": { "@id": "https://chrisjvargo.com/#person" }
+    },
+    {
+      "@type": ["CollegeOrUniversity", "Organization"],
+      "@id": "https://www.colorado.edu/#organization",
+      "name": "University of Colorado Boulder",
+      "url": "https://www.colorado.edu/",
+      "logo": "https://chrisjvargo.com/assets/cu-mark.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1B15 Armory Building",
+        "addressLocality": "Boulder",
+        "addressRegion": "CO",
+        "postalCode": "80303",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/University_of_Colorado_Boulder",
+        "https://www.wikidata.org/wiki/Q736674"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://chrisjvargo.com/#person",
+      "name": "Chris J. Vargo",
+      "honorificPrefix": "Dr.",
+      "url": "https://chrisjvargo.com/",
+      "email": "mailto:christopher.vargo@colorado.edu",
+      "affiliation": { "@id": "https://www.colorado.edu/#organization" },
+      "sameAs": [
+        "https://www.coursera.org/instructor/chris-vargo",
+        "https://orcid.org/0000-0003-1733-2506",
+        "https://github.com/chrisjvargo",
+        "https://www.linkedin.com/in/chrisjvargo/"
+      ]
+    },
     {
       "@type": ["LearningResource", "SoftwareApplication"],
       "name": "Brandzooka CTV Screening Room",
@@ -33,18 +77,9 @@
       "isAccessibleForFree": true,
       "url": "https://chrisjvargo.com/brandzooka-ctv-lab/",
       "description": "Free interactive Connected TV (CTV) advertising lab featuring 115 real Brandzooka video creatives across 148 flights with completion rate, CTR, viewability, impressions, and targeting.",
-      "dateModified": "2026-12-27",
-      "author": {
-        "@type": "Person",
-        "name": "Chris J. Vargo",
-        "url": "https://chrisjvargo.com/",
-        "sameAs": "https://www.coursera.org/instructor/chris-vargo"
-      },
-      "provider": {
-        "@type": "CollegeOrUniversity",
-        "name": "University of Colorado Boulder",
-        "url": "https://www.colorado.edu/"
-      },
+      "dateModified": "2026-12-27T00:00:00Z",
+      "author": { "@id": "https://chrisjvargo.com/#person" },
+      "provider": { "@id": "https://www.colorado.edu/#organization" },
       "isPartOf": {
         "@type": "Course",
         "name": "Programmatic Advertising (CU Boulder Digital Advertising Specialization)",
@@ -64,7 +99,7 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="brand">
-      <div class="course-tag">CU Boulder · <a href="https://www.coursera.org/learn/programmatic-advertising" style="color:inherit;text-decoration:underline;">Programmatic Advertising (Coursera)</a> · <a href="https://www.coursera.org/specializations/digital-advertising-strategy" style="color:inherit;text-decoration:underline;">Digital Advertising Specialization</a></div>
+      <div class="course-tag">CU Boulder · <a href="https://www.coursera.org/learn/programmatic-advertising">Programmatic Advertising (Coursera)</a> · <a href="https://www.coursera.org/specializations/digital-advertising-strategy">Digital Advertising Specialization</a></div>
       <h1>Brandzooka <span class="h1-accent">Screening Room</span></h1>
     </div>
     <div class="topbar-side">
@@ -76,17 +111,17 @@
 <div class="toolbar" id="toolbar">
   <div class="toolbar-row">
     <input class="search" id="search" type="search" placeholder="Search titles, advertisers, domains…" aria-label="Search flights" autocomplete="off">
-    <select id="sortSel" aria-label="Sort flights">
-      <option value="completion-desc">Sort: Completion ↓</option>
-      <option value="ctr-desc">Sort: Click-through ↓</option>
-      <option value="viewability-desc">Sort: Viewability ↓</option>
-      <option value="impressions-desc">Sort: Impressions ↓</option>
-      <option value="clicks-desc">Sort: Clicks ↓</option>
-      <option value="delivery-desc">Sort: Delivery vs plan ↓</option>
-      <option value="spent-desc">Sort: Spend ↓</option>
-      <option value="duration-asc">Sort: Shortest creative</option>
-      <option value="duration-desc">Sort: Longest creative</option>
-      <option value="title-asc">Sort: Title A–Z</option>
+    <select id="sortSel" aria-label="Order flights">
+      <option value="completion-desc">Completion ↓</option>
+      <option value="ctr-desc">Click-through ↓</option>
+      <option value="viewability-desc">Viewability ↓</option>
+      <option value="impressions-desc">Impressions ↓</option>
+      <option value="clicks-desc">Clicks ↓</option>
+      <option value="delivery-desc">Delivery vs plan ↓</option>
+      <option value="spent-desc">Spend ↓</option>
+      <option value="duration-asc">Shortest creative</option>
+      <option value="duration-desc">Longest creative</option>
+      <option value="title-asc">Title A–Z</option>
     </select>
     <span class="result-count" id="resultCount"></span>
   </div>
@@ -141,7 +176,7 @@
         <li>Some audience values are <strong>hashed codes</strong> (e.g. place IDs). They prove targeting existed but can't be read — the page labels them instead of guessing.</li>
         <li>Daypart grids show active hours across a 7-day flight week. Weekday mapping is unverified, so days are numbered, not named.</li>
         <li>Landing-page links are 2017 originals. Many are dead; they still show what the click was selling.</li>
-        <li>Built by <a href="https://chrisjvargo.com/" style="color:inherit;text-decoration:underline;">Dr. Chris J. Vargo</a> (University of Colorado Boulder) as the open-access companion lab for <a href="https://www.coursera.org/learn/programmatic-advertising" style="color:inherit;text-decoration:underline;">Programmatic Advertising</a> in the <a href="https://www.coursera.org/specializations/digital-advertising-strategy" style="color:inherit;text-decoration:underline;">Digital Advertising: Strategy, Media Planning &amp; Analytics Specialization</a> on Coursera. Updated December 2026.</li>
+        <li>Built by <a href="https://chrisjvargo.com/">Dr. Chris J. Vargo</a> (<a href="https://chrisjvargo.com/teaching/">Teaching &amp; Courses</a>, University of Colorado Boulder) as the open-access companion lab for <a href="https://www.coursera.org/learn/programmatic-advertising">Programmatic Advertising</a> in the <a href="https://www.coursera.org/specializations/digital-advertising-strategy">Digital Advertising: Strategy, Media Planning &amp; Analytics Specialization</a> on Coursera. Companion resources: <a href="https://chrisjvargo.com/tiktok-ads-studio/">TikTok Ads Studio</a> · <a href="https://github.com/chrisjvargo/digital-advertising-2027-templates">2027 Media Planning &amp; GEO Templates</a>. Updated December 2026.</li>
       </ul>
     </div>
   </div>
